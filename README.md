@@ -38,9 +38,9 @@ I'm passionate about Cybersecurity and low-level system internals.
 ## ⏱️ Coding Stats
  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=435&lines=Talk+is+cheap.+Show+me+the+code.)](https://git.io/typing-svg) 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C000%20hrs%2031%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C005%20hrs%2053%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-318%20hrs%206%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-318%20hrs%2022%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -85,35 +85,35 @@ Sunday                   1075 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   6 hrs 56 mins       ██████████████░░░░░░░░░░░   56.77 % 
-Markdown                 3 hrs 38 mins       ███████░░░░░░░░░░░░░░░░░░   29.81 % 
-IDA                      36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.91 % 
-C++                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.21 % 
-Other                    18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.52 % 
+Python                   9 hrs 47 mins       ████████████████░░░░░░░░░   65.08 % 
+Markdown                 3 hrs 11 mins       █████░░░░░░░░░░░░░░░░░░░░   21.19 % 
+Text                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.71 % 
+IDA                      27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.09 % 
+C++                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.62 % 
 
 🔥 Editors: 
-Neovim                   11 hrs 18 mins      ███████████████████████░░   92.48 % 
-IDA Pro                  47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.47 % 
-Vim                      7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.04 % 
-Unknown Editor           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
+Neovim                   14 hrs 15 mins      ████████████████████████░   94.79 % 
+IDA Pro                  39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.36 % 
+Vim                      7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.84 % 
+Unknown Editor           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🐱‍💻 Projects: 
-2023-ISCC-Group-stage-mat5 hrs 22 mins       ███████████░░░░░░░░░░░░░░   43.97 % 
-Unknown Project          4 hrs 13 mins       █████████░░░░░░░░░░░░░░░░   34.47 % 
-ctf-repo                 1 hr 48 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.76 % 
-c-cpp_studyProject       35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.87 % 
-blog                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.67 % 
+2023-ISCC-Group-stage-mat7 hrs 45 mins       █████████████░░░░░░░░░░░░   51.53 % 
+Unknown Project          5 hrs 7 mins        █████████░░░░░░░░░░░░░░░░   34.11 % 
+ctf-repo                 1 hr 3 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.06 % 
+c-cpp_studyProject       29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.31 % 
+shellhook                21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.43 % 
 
 💻 Operating System: 
-Linux                    12 hrs 14 mins      █████████████████████████   100.00 % 
+Linux                    15 hrs 2 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 23 mins (3.26%)
+⏱ AI Coding Time: 23 mins (2.65%)
 
-✍️ 9 lines written by AI, 1,675 lines written by hand (0.53% AI-written)
+✍️ 9 lines written by AI, 1,940 lines written by hand (0.46% AI-written)
 
 🔤 175,061 Input Tokens, 12,608 Output Tokens
 
@@ -125,10 +125,10 @@ GPT                      9 lines             ███████████�
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.53% of written lines came from AI
+🧑‍💻 Mostly Hands-On — 0.46% of written lines came from AI
 📄 Detailed Prompter — average 867 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 99.49% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 99.56% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -144,6 +144,6 @@ JavaScript               2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 28/11/2026 03:48:14 UTC
+ Last Updated on 29/11/2026 02:55:13 UTC
 <!--END_SECTION:waka-->
 
