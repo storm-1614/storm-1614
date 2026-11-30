@@ -38,7 +38,7 @@ I'm passionate about Cybersecurity and low-level system internals.
 ## ⏱️ Coding Stats
  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=435&lines=Talk+is+cheap.+Show+me+the+code.)](https://git.io/typing-svg) 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C005%20hrs%2053%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C010%20hrs%203%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-318%20hrs%2022%20mins-blue?style=flat)
 
@@ -85,39 +85,39 @@ Sunday                   1075 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   9 hrs 47 mins       ████████████████░░░░░░░░░   65.08 % 
-Markdown                 3 hrs 11 mins       █████░░░░░░░░░░░░░░░░░░░░   21.19 % 
-Text                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.71 % 
-IDA                      27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.09 % 
-C++                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.62 % 
+Python                   9 hrs 4 mins        █████████████████░░░░░░░░   66.08 % 
+Markdown                 2 hrs 39 mins       █████░░░░░░░░░░░░░░░░░░░░   19.32 % 
+C++                      39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.75 % 
+Text                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.06 % 
+IDA                      27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.38 % 
 
 🔥 Editors: 
-Neovim                   14 hrs 15 mins      ████████████████████████░   94.79 % 
-IDA Pro                  39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.36 % 
-Vim                      7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.84 % 
+Neovim                   12 hrs 57 mins      ████████████████████████░   94.29 % 
+IDA Pro                  39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.77 % 
+Vim                      7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.92 % 
 Unknown Editor           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 
 🐱‍💻 Projects: 
-2023-ISCC-Group-stage-mat7 hrs 45 mins       █████████████░░░░░░░░░░░░   51.53 % 
-Unknown Project          5 hrs 7 mins        █████████░░░░░░░░░░░░░░░░   34.11 % 
-ctf-repo                 1 hr 3 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.06 % 
-c-cpp_studyProject       29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.31 % 
-shellhook                21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.43 % 
+2023-ISCC-Group-stage-mat7 hrs 47 mins       ██████████████░░░░░░░░░░░   56.68 % 
+Unknown Project          3 hrs 44 mins       ███████░░░░░░░░░░░░░░░░░░   27.30 % 
+ctf-repo                 50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.15 % 
+c-cpp_studyProject       45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.51 % 
+shellhook                21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.66 % 
 
 💻 Operating System: 
-Linux                    15 hrs 2 mins       █████████████████████████   100.00 % 
+Linux                    13 hrs 44 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 23 mins (2.65%)
+⏱ AI Coding Time: 23 mins (2.91%)
 
-✍️ 9 lines written by AI, 1,940 lines written by hand (0.46% AI-written)
+✍️ 9 lines written by AI, 1,409 lines written by hand (0.63% AI-written)
 
 🔤 175,061 Input Tokens, 12,608 Output Tokens
 
-💵 $3.62 Estimated AI Cost This Week
+💵 $1.33 Estimated AI Cost This Week
 
 🧠 4 AI Sessions, 11 AI Prompts
 
@@ -125,10 +125,10 @@ GPT                      9 lines             ███████████�
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.46% of written lines came from AI
+🧑‍💻 Mostly Hands-On — 0.63% of written lines came from AI
 📄 Detailed Prompter — average 867 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 99.56% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 99.41% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -144,6 +144,6 @@ JavaScript               2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 29/11/2026 02:55:13 UTC
+ Last Updated on 30/11/2026 03:12:56 UTC
 <!--END_SECTION:waka-->
 
