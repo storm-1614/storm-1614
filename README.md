@@ -85,49 +85,48 @@ Sunday                   1075 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Python                   8 hrs 27 mins       ██████████████████░░░░░░░   72.36 % 
-Markdown                 2 hrs 8 mins        █████░░░░░░░░░░░░░░░░░░░░   18.27 % 
-Text                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.77 % 
-Other                    17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.53 % 
-IDA                      8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.21 % 
+Python                   6 hrs 43 mins       ████████████████░░░░░░░░░   62.80 % 
+Markdown                 2 hrs 59 mins       ███████░░░░░░░░░░░░░░░░░░   27.93 % 
+Text                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.22 % 
+Other                    12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.91 % 
+IDA                      8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.32 % 
 
 🔥 Editors: 
-Neovim                   11 hrs 21 mins      ████████████████████████░   97.14 % 
-IDA Pro                  19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.84 % 
+Neovim                   10 hrs 29 mins      █████████████████████████   98.02 % 
+IDA Pro                  12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.97 % 
 Unknown Editor           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 
 🐱‍💻 Projects: 
-2023-ISCC-Group-stage-mat7 hrs 47 mins       █████████████████░░░░░░░░   66.56 % 
-Unknown Project          2 hrs 37 mins       ██████░░░░░░░░░░░░░░░░░░░   22.40 % 
-ctf-repo                 31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 % 
-shellhook                21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
-blog                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
+2023-ISCC-Group-stage-mat6 hrs 2 mins        ██████████████░░░░░░░░░░░   56.46 % 
+Unknown Project          2 hrs 37 mins       ██████░░░░░░░░░░░░░░░░░░░   24.53 % 
+c-cpp_studyProject       57 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.91 % 
+ctf-repo                 30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.78 % 
+shellhook                21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.41 % 
 
 💻 Operating System: 
-Linux                    11 hrs 41 mins      █████████████████████████   100.00 % 
+Linux                    10 hrs 42 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 23 mins (3.31%)
+⏱ AI Coding Time: 20 mins (3.14%)
 
-✍️ 9 lines written by AI, 1,388 lines written by hand (0.64% AI-written)
+✍️ 133 lines written by AI, 1,227 lines written by hand (9.78% AI-written)
 
-🔤 149,286 Input Tokens, 12,012 Output Tokens
+🔤 116,740 Input Tokens, 15,098 Output Tokens
 
-💵 $1.26 Estimated AI Cost This Week
+💵 $0.62 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 9 AI Prompts
+🧠 2 AI Sessions, 5 AI Prompts
 
-GPT                      9 lines             █████████████████████████   100.00 % 
-DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      133 lines           █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.64% of written lines came from AI
-📄 Detailed Prompter — average 790 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 99.4% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 9.78% of written lines came from AI
+📄 Detailed Prompter — average 939 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🔍 Hands-On Reviewer — 90.76% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -143,6 +142,6 @@ JavaScript               2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 02/12/2026 17:20:22 UTC
+ Last Updated on 03/12/2026 21:25:26 UTC
 <!--END_SECTION:waka-->
 
