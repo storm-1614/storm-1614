@@ -85,46 +85,45 @@ Sunday                   1075 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 52 mins             ██████████░░░░░░░░░░░░░░░   39.07 % 
-C                        43 mins             ████████░░░░░░░░░░░░░░░░░   32.13 % 
-Other                    31 mins             ██████░░░░░░░░░░░░░░░░░░░   23.05 % 
-C++                      5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.87 % 
-Makefile                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.88 % 
+Markdown                 1 hr 20 mins        █████████████░░░░░░░░░░░░   52.74 % 
+C                        43 mins             ███████░░░░░░░░░░░░░░░░░░   28.44 % 
+Other                    21 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.73 % 
+C++                      5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
+Makefile                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.66 % 
 
 🔥 Editors: 
-Neovim                   2 hrs 15 mins       █████████████████████████   100.00 % 
+Neovim                   2 hrs 33 mins       █████████████████████████   100.00 % 
 Unknown Editor           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🐱‍💻 Projects: 
-c-cpp_studyProject       2 hrs 4 mins        ███████████████████████░░   92.19 % 
-宿舍                       10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.54 % 
-Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
+c-cpp_studyProject       2 hrs 4 mins        ████████████████████░░░░░   81.60 % 
+Unknown Project          28 mins             █████░░░░░░░░░░░░░░░░░░░░   18.40 % 
 
 💻 Operating System: 
-Linux                    2 hrs 15 mins       █████████████████████████   100.00 % 
+Linux                    2 hrs 33 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 36 mins (26.76%)
+⏱ AI Coding Time: 26 mins (17.01%)
 
-✍️ 133 lines written by AI, 115 lines written by hand (53.63% AI-written)
+✍️ 133 lines written by AI, 141 lines written by hand (48.54% AI-written)
 
-🔤 50,400 Input Tokens, 10,157 Output Tokens
+🔤 46,922 Input Tokens, 7,754 Output Tokens
 
-💵 $0.30 Estimated AI Cost This Week
+💵 $0.24 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 15 AI Prompts
+🧠 4 AI Sessions, 12 AI Prompts
 
 GPT                      133 lines           █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 53.63% of written lines came from AI
-📝 Concise Prompter — average 162 characters per prompt
+⚖️ Balanced with AI — 48.54% of written lines came from AI
+📝 Concise Prompter — average 199 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 46.59% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 51.64% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -140,6 +139,6 @@ JavaScript               2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 07/12/2026 03:06:08 UTC
+ Last Updated on 08/12/2026 07:29:30 UTC
 <!--END_SECTION:waka-->
 
