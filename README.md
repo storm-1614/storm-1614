@@ -38,7 +38,7 @@ I'm passionate about Cybersecurity and low-level system internals.
 ## ⏱️ Coding Stats
  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=435&lines=Talk+is+cheap.+Show+me+the+code.)](https://git.io/typing-svg) 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C011%20hrs%2044%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C012%20hrs%2012%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-318%20hrs%2026%20mins-blue?style=flat)
 
@@ -85,45 +85,46 @@ Sunday                   1075 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Markdown                 1 hr 20 mins        █████████████░░░░░░░░░░░░   52.74 % 
-C                        43 mins             ███████░░░░░░░░░░░░░░░░░░   28.44 % 
-Other                    21 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.73 % 
-C++                      5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
-Makefile                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.66 % 
+Markdown                 1 hr 23 mins        ███████████░░░░░░░░░░░░░░   43.58 % 
+C                        43 mins             ██████░░░░░░░░░░░░░░░░░░░   22.70 % 
+Rust                     35 mins             █████░░░░░░░░░░░░░░░░░░░░   18.70 % 
+Other                    21 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.96 % 
+C++                      5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.73 % 
 
 🔥 Editors: 
-Neovim                   2 hrs 33 mins       █████████████████████████   100.00 % 
+Neovim                   3 hrs 11 mins       █████████████████████████   100.00 % 
 Unknown Editor           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🐱‍💻 Projects: 
-c-cpp_studyProject       2 hrs 4 mins        ████████████████████░░░░░   81.60 % 
-Unknown Project          28 mins             █████░░░░░░░░░░░░░░░░░░░░   18.40 % 
+c-cpp_studyProject       2 hrs 4 mins        ████████████████░░░░░░░░░   65.14 % 
+mcpfs                    35 mins             █████░░░░░░░░░░░░░░░░░░░░   18.70 % 
+Unknown Project          30 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.16 % 
 
 💻 Operating System: 
-Linux                    2 hrs 33 mins       █████████████████████████   100.00 % 
+Linux                    3 hrs 11 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 26 mins (17.01%)
+⏱ AI Coding Time: 40 mins (21.2%)
 
-✍️ 133 lines written by AI, 141 lines written by hand (48.54% AI-written)
+✍️ 133 lines written by AI, 142 lines written by hand (48.36% AI-written)
 
-🔤 46,922 Input Tokens, 7,754 Output Tokens
+🔤 81,957 Input Tokens, 9,876 Output Tokens
 
-💵 $0.24 Estimated AI Cost This Week
+💵 $0.35 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 12 AI Prompts
+🧠 5 AI Sessions, 18 AI Prompts
 
 GPT                      133 lines           █████████████████████████   100.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 48.54% of written lines came from AI
-📝 Concise Prompter — average 199 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 51.64% of changed lines were hand-edited
+⚖️ Balanced with AI — 48.36% of written lines came from AI
+📝 Concise Prompter — average 272 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🔍 Hands-On Reviewer — 51.99% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -139,6 +140,6 @@ JavaScript               2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026 07:29:30 UTC
+ Last Updated on 09/12/2026 06:32:15 UTC
 <!--END_SECTION:waka-->
 
