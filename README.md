@@ -50,7 +50,7 @@ I'm passionate about Cybersecurity and low-level system internals.
 
 > 📦 1.8 MB Used in GitHub's Storage 
  > 
-> 🏆 602 Contributions in the Year 2026
+> 🏆 604 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -62,7 +62,7 @@ I'm passionate about Cybersecurity and low-level system internals.
 
 ```text
 🌞 Morning                2026 commits        ██████░░░░░░░░░░░░░░░░░░░   22.91 % 
-🌆 Daytime                4232 commits        ████████████░░░░░░░░░░░░░   47.86 % 
+🌆 Daytime                4234 commits        ████████████░░░░░░░░░░░░░   47.87 % 
 🌃 Evening                2532 commits        ███████░░░░░░░░░░░░░░░░░░   28.63 % 
 🌙 Night                  53 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
 ```
@@ -73,9 +73,9 @@ Monday                   1789 commits        █████░░░░░░�
 Tuesday                  958 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.83 % 
 Wednesday                1363 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.41 % 
 Thursday                 1592 commits        ████░░░░░░░░░░░░░░░░░░░░░   18.00 % 
-Friday                   1229 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.90 % 
-Saturday                 837 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.47 % 
-Sunday                   1075 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.16 % 
+Friday                   1229 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.89 % 
+Saturday                 839 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.49 % 
+Sunday                   1075 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.15 % 
 ```
 
 
@@ -85,38 +85,40 @@ Sunday                   1075 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    2 hrs 2 mins        █████████████░░░░░░░░░░░░   51.53 % 
-C                        43 mins             █████░░░░░░░░░░░░░░░░░░░░   18.21 % 
-Rust                     37 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.82 % 
-Markdown                 30 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.92 % 
-C++                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.52 % 
+Other                    2 hrs 4 mins        ████████████████░░░░░░░░░   63.43 % 
+Rust                     37 mins             █████░░░░░░░░░░░░░░░░░░░░   19.12 % 
+Markdown                 30 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.62 % 
+C++                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.83 % 
 
 🔥 Editors: 
-Neovim                   3 hrs 56 mins       █████████████████████████   99.68 % 
-Unknown Editor           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
+Neovim                   3 hrs 13 mins       █████████████████████████   98.47 % 
+Dsh                      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
+Unknown Editor           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 % 
 
 🐱‍💻 Projects: 
-Linux_cleaner            2 hrs 2 mins        █████████████░░░░░░░░░░░░   51.53 % 
-c-cpp_studyProject       43 mins             █████░░░░░░░░░░░░░░░░░░░░   18.21 % 
-mcpfs                    37 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.82 % 
-Unknown Project          34 mins             ████░░░░░░░░░░░░░░░░░░░░░   14.44 % 
+Linux_cleaner            2 hrs 2 mins        ████████████████░░░░░░░░░   62.28 % 
+mcpfs                    37 mins             █████░░░░░░░░░░░░░░░░░░░░   19.12 % 
+Unknown Project          34 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.45 % 
+dsh-wakatime-selftest    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.98 % 
+storm                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
 
 💻 Operating System: 
-Linux                    3 hrs 56 mins       █████████████████████████   100.00 % 
+Linux                    3 hrs 13 mins       █████████████████████████   98.85 % 
+Unknown OS               2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.15 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 19 mins (58.75%)
+⏱ AI Coding Time: 2 hrs 21 mins (72.16%)
 
-✍️ 0 lines written by AI, 142 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 52 lines written by hand (0.0% AI-written)
 
-🔤 635,159 Input Tokens, 206,925 Output Tokens
+🔤 648,843 Input Tokens, 215,842 Output Tokens
 
 💵 $6.54 Estimated AI Cost This Week
 
-🧠 16 AI Sessions, 45 AI Prompts
+🧠 18 AI Sessions, 45 AI Prompts
 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -124,7 +126,7 @@ Gemini                   0 lines             ░░░░░░░░░░░�
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
 📄 Detailed Prompter — average 800 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
+🔁 Iterative Prompter — average 2 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -141,6 +143,6 @@ HTML                     2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 11/12/2026 11:28:09 UTC
+ Last Updated on 12/12/2026 11:46:35 UTC
 <!--END_SECTION:waka-->
 
