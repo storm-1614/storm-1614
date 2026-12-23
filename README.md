@@ -33,6 +33,7 @@ I'm passionate about Cybersecurity and low-level system internals.
 
 ### More
 ![Codex](assets/codex.svg)
+![](https://img.shields.io/badge/deepseek_harness-5786FE?style=for-the-badge&logo=deepseek&logoColor=white)
 ![](https://img.shields.io/badge/PWNTOOL-000000?style=for-the-badge&logo=zsh&logoColor=white)
 ![](https://img.shields.io/badge/firefox-FF7139?style=for-the-badge&logo=firefox&logoColor=white)
 ## ⏱️ Coding Stats
