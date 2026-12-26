@@ -43,7 +43,7 @@ I'm passionate about Cybersecurity and low-level system internals.
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-334%20hrs%2056%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-60.42%20million%20lines%20of%20code-blue?style=flat)
 
@@ -64,7 +64,7 @@ I'm passionate about Cybersecurity and low-level system internals.
 ```text
 🌞 Morning                2042 commits        ██████░░░░░░░░░░░░░░░░░░░   22.92 % 
 🌆 Daytime                4264 commits        ████████████░░░░░░░░░░░░░   47.86 % 
-🌃 Evening                2550 commits        ███████░░░░░░░░░░░░░░░░░░   28.62 % 
+🌃 Evening                2551 commits        ███████░░░░░░░░░░░░░░░░░░   28.63 % 
 🌙 Night                  53 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
 ```
 📅 **I'm Most Productive on Monday** 
@@ -73,8 +73,8 @@ I'm passionate about Cybersecurity and low-level system internals.
 Monday                   1812 commits        █████░░░░░░░░░░░░░░░░░░░░   20.34 % 
 Tuesday                  990 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
 Wednesday                1365 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.32 % 
-Thursday                 1597 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.93 % 
-Friday                   1229 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.80 % 
+Thursday                 1598 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.93 % 
+Friday                   1229 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.79 % 
 Saturday                 839 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.42 % 
 Sunday                   1077 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.09 % 
 ```
@@ -86,48 +86,50 @@ Sunday                   1077 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    5 hrs 24 mins       █████████████████████░░░░   83.63 % 
-Markdown                 48 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.41 % 
-PHP                      11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.95 % 
-Bash                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.55 % 
-JSON                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.38 % 
+Other                    4 hrs 49 mins       █████████████████░░░░░░░░   67.05 % 
+Python                   1 hr 10 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.36 % 
+Markdown                 48 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.18 % 
+PHP                      11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.66 % 
+Bash                     9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
 
 🔥 Editors: 
-Unknown Editor           3 hrs 40 mins       ██████████████░░░░░░░░░░░   56.84 % 
-Neovim                   2 hrs 47 mins       ███████████░░░░░░░░░░░░░░   43.16 % 
+Neovim                   3 hrs 31 mins       ████████████░░░░░░░░░░░░░   49.04 % 
+Unknown Editor           2 hrs 54 mins       ██████████░░░░░░░░░░░░░░░   40.55 % 
+Dsh                      44 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.41 % 
 
 🐱‍💻 Projects: 
-starnotes                1 hr 31 mins        ██████░░░░░░░░░░░░░░░░░░░   23.62 % 
-DataSecTheory            52 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.47 % 
-课件                       45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.76 % 
-storm                    43 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.16 % 
-Unknown Project          42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.03 % 
+Unknown Project          2 hrs 1 min         ███████░░░░░░░░░░░░░░░░░░   28.21 % 
+DataSecTheory            52 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.13 % 
+starnotes                45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.61 % 
+课件                       45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.59 % 
+01-撤回之后                  37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.66 % 
 
 💻 Operating System: 
-Linux                    6 hrs 28 mins       █████████████████████████   100.00 % 
+Linux                    7 hrs 11 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 22 mins (52.22%)
+⏱ AI Coding Time: 3 hrs 15 mins (45.38%)
 
-✍️ 98 lines written by AI, 381 lines written by hand (20.46% AI-written)
+✍️ 341 lines written by AI, 424 lines written by hand (44.58% AI-written)
 
-🔤 5,038,497 Input Tokens, 858,574 Output Tokens
+🔤 3,892,788 Input Tokens, 810,748 Output Tokens
 
-💵 $506.69 Estimated AI Cost This Week
+💵 $380.22 Estimated AI Cost This Week
 
-🧠 28 AI Sessions, 65 AI Prompts
+🧠 29 AI Sessions, 66 AI Prompts
 
-GPT                      98 lines            █████████████████████████   100.00 % 
+DeepSeek                 341 lines           █████████████████████████   100.00 % 
 Dsh-Wakatime             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 20.46% of written lines came from AI
-📄 Detailed Prompter — average 638 characters per prompt
+⚖️ Balanced with AI — 44.58% of written lines came from AI
+📄 Detailed Prompter — average 517 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 83.04% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 61.03% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -143,6 +145,6 @@ JavaScript               2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 25/12/2026 02:15:37 UTC
+ Last Updated on 26/12/2026 02:06:30 UTC
 <!--END_SECTION:waka-->
 
