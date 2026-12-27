@@ -39,9 +39,9 @@ I'm passionate about Cybersecurity and low-level system internals.
 ## ⏱️ Coding Stats
  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=435&lines=Talk+is+cheap.+Show+me+the+code.)](https://git.io/typing-svg) 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C029%20hrs%206%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C030%20hrs%2024%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-334%20hrs%2056%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-335%20hrs%2055%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -86,50 +86,50 @@ Sunday                   1077 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    4 hrs 49 mins       █████████████████░░░░░░░░   67.05 % 
-Python                   1 hr 10 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.36 % 
-Markdown                 48 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.18 % 
-PHP                      11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.66 % 
-Bash                     9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
+Other                    5 hrs 3 mins        █████████████████░░░░░░░░   67.73 % 
+Python                   1 hr 10 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.76 % 
+Markdown                 50 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.29 % 
+PHP                      11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.56 % 
+Bash                     9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
 
 🔥 Editors: 
-Neovim                   3 hrs 31 mins       ████████████░░░░░░░░░░░░░   49.04 % 
-Unknown Editor           2 hrs 54 mins       ██████████░░░░░░░░░░░░░░░   40.55 % 
-Dsh                      44 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.41 % 
+Neovim                   4 hrs               █████████████░░░░░░░░░░░░   53.65 % 
+Unknown Editor           2 hrs 9 mins        ███████░░░░░░░░░░░░░░░░░░   28.85 % 
+Dsh                      1 hr 18 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.50 % 
 
 🐱‍💻 Projects: 
-Unknown Project          2 hrs 1 min         ███████░░░░░░░░░░░░░░░░░░   28.21 % 
-DataSecTheory            52 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.13 % 
-starnotes                45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.61 % 
-课件                       45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.59 % 
-01-撤回之后                  37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.66 % 
+Unknown Project          2 hrs 1 min         ███████░░░░░░░░░░░░░░░░░░   27.19 % 
+DataSecTheory            52 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.69 % 
+课件                       45 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.21 % 
+storm                    44 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.02 % 
+01-撤回之后                  37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.35 % 
 
 💻 Operating System: 
-Linux                    7 hrs 11 mins       █████████████████████████   100.00 % 
+Linux                    7 hrs 27 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 15 mins (45.38%)
+⏱ AI Coding Time: 3 hrs 42 mins (49.66%)
 
-✍️ 341 lines written by AI, 424 lines written by hand (44.58% AI-written)
+✍️ 344 lines written by AI, 424 lines written by hand (44.79% AI-written)
 
-🔤 3,892,788 Input Tokens, 810,748 Output Tokens
+🔤 3,674,136 Input Tokens, 854,331 Output Tokens
 
-💵 $380.22 Estimated AI Cost This Week
+💵 $253.72 Estimated AI Cost This Week
 
-🧠 29 AI Sessions, 66 AI Prompts
+🧠 34 AI Sessions, 75 AI Prompts
 
-DeepSeek                 341 lines           █████████████████████████   100.00 % 
+DeepSeek                 344 lines           █████████████████████████   100.00 % 
 Dsh-Wakatime             0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 44.58% of written lines came from AI
-📄 Detailed Prompter — average 517 characters per prompt
+⚖️ Balanced with AI — 44.79% of written lines came from AI
+📝 Concise Prompter — average 489 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 61.03% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 60.82% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -145,6 +145,6 @@ JavaScript               2 repos             █░░░░░░░░░░�
 
 
 
- Last Updated on 26/12/2026 02:06:30 UTC
+ Last Updated on 27/12/2026 01:17:48 UTC
 <!--END_SECTION:waka-->
 
