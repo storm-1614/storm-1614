@@ -39,44 +39,44 @@ I'm passionate about Cybersecurity and low-level system internals.
 ## ⏱️ Coding Stats
  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=435&lines=Talk+is+cheap.+Show+me+the+code.)](https://git.io/typing-svg) 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C032%20hrs%2013%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C033%20hrs%208%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-343%20hrs%207%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-346%20hrs%2039%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-11-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-60.42%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-60.49%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 1.8 MB Used in GitHub's Storage 
  > 
-> 🏆 615 Contributions in the Year 2026
+> 🏆 1 Contributions in the Year 2027
  > 
 > 💼 Opted to Hire
  > 
-> 📜 29 Public Repositories 
+> 📜 30 Public Repositories 
  > 
 > 🔑 4 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                2042 commits        ██████░░░░░░░░░░░░░░░░░░░   22.92 % 
-🌆 Daytime                4264 commits        ████████████░░░░░░░░░░░░░   47.85 % 
-🌃 Evening                2552 commits        ███████░░░░░░░░░░░░░░░░░░   28.64 % 
-🌙 Night                  53 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.59 % 
+🌞 Morning                2042 commits        ██████░░░░░░░░░░░░░░░░░░░   22.91 % 
+🌆 Daytime                4266 commits        ████████████░░░░░░░░░░░░░   47.85 % 
+🌃 Evening                2553 commits        ███████░░░░░░░░░░░░░░░░░░   28.64 % 
+🌙 Night                  54 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
 Monday                   1812 commits        █████░░░░░░░░░░░░░░░░░░░░   20.33 % 
-Tuesday                  990 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
-Wednesday                1365 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.32 % 
-Thursday                 1599 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.94 % 
-Friday                   1229 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.79 % 
-Saturday                 839 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.42 % 
-Sunday                   1077 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.09 % 
+Tuesday                  990 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.10 % 
+Wednesday                1365 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.31 % 
+Thursday                 1602 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.97 % 
+Friday                   1230 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.80 % 
+Saturday                 839 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.41 % 
+Sunday                   1077 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.08 % 
 ```
 
 
@@ -86,49 +86,49 @@ Sunday                   1077 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    19 hrs 37 mins      █████████████████████░░░░   82.93 % 
-Python                   1 hr 56 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.19 % 
-Markdown                 1 hr 53 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.00 % 
-Bash                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.49 % 
-directory                4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
+Other                    23 hrs 32 mins      █████████████████████░░░░   84.51 % 
+Markdown                 2 hrs 10 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.79 % 
+Python                   1 hr 56 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.95 % 
+Bash                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.42 % 
+directory                4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
 
 🔥 Editors: 
-Dsh                      18 hrs 47 mins      ████████████████████░░░░░   79.41 % 
-Neovim                   4 hrs 35 mins       █████░░░░░░░░░░░░░░░░░░░░   19.39 % 
-Codex Vscode             16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.20 % 
+Dsh                      20 hrs 20 mins      ██████████████████░░░░░░░   73.00 % 
+Neovim                   7 hrs 14 mins       ██████░░░░░░░░░░░░░░░░░░░   25.98 % 
+Codex Vscode             16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
 Unknown Editor           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 VS Code                  0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🐱‍💻 Projects: 
-ctf-repo                 8 hrs 24 mins       █████████░░░░░░░░░░░░░░░░   35.53 % 
-创业模拟                     7 hrs 56 mins       ████████░░░░░░░░░░░░░░░░░   33.58 % 
-storm                    1 hr 41 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.14 % 
-Unknown Project          1 hr 37 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.86 % 
-1-13                     1 hr 33 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.61 % 
+创业模拟                     12 hrs 8 mins       ███████████░░░░░░░░░░░░░░   43.57 % 
+ctf-repo                 8 hrs 24 mins       ████████░░░░░░░░░░░░░░░░░   30.19 % 
+storm                    1 hr 41 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.07 % 
+Unknown Project          1 hr 37 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.83 % 
+1-13                     1 hr 33 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.61 % 
 
 💻 Operating System: 
-Linux                    23 hrs 39 mins      █████████████████████████   100.00 % 
+Linux                    27 hrs 51 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 43 mins (49.53%)
+⏱ AI Coding Time: 14 hrs 52 mins (53.39%)
 
-✍️ 12,767 lines written by AI, 47 lines written by hand (99.63% AI-written)
+✍️ 12,874 lines written by AI, 47 lines written by hand (99.64% AI-written)
 
-🔤 28,038,388 Input Tokens, 10,100,487 Output Tokens
+🔤 33,370,024 Input Tokens, 11,310,358 Output Tokens
 
-💵 $1806.09 Estimated AI Cost This Week
+💵 $2041.72 Estimated AI Cost This Week
 
-🧠 95 AI Sessions, 402 AI Prompts
+🧠 129 AI Sessions, 472 AI Prompts
 
-DeepSeek                 3,876 lines         █████████████████████░░░░   85.79 % 
-GPT                      642 lines           ████░░░░░░░░░░░░░░░░░░░░░   14.21 % 
+DeepSeek                 3,977 lines         █████████████████████░░░░   85.99 % 
+GPT                      648 lines           ████░░░░░░░░░░░░░░░░░░░░░   14.01 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.63% of written lines came from AI
-📝 Concise Prompter — average 289 characters per prompt
+🤖 AI-Driven — 99.64% of written lines came from AI
+📝 Concise Prompter — average 363 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
 🚀 High AI Trust — 0.45% of changed lines were hand-edited
 ```
@@ -136,16 +136,16 @@ GPT                      642 lines           ████░░░░░░░�
 **I Mostly Code in Python** 
 
 ```text
-Python                   13 repos            █████████░░░░░░░░░░░░░░░░   36.11 % 
-C++                      6 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
-Rust                     4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
-HTML                     2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
-JavaScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
+Python                   15 repos            ██████████░░░░░░░░░░░░░░░   39.47 % 
+C++                      6 repos             ████░░░░░░░░░░░░░░░░░░░░░   15.79 % 
+Rust                     4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   10.53 % 
+HTML                     2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
+JavaScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
 ```
 
 
 
 
- Last Updated on 31/12/2026 02:17:24 UTC
+ Last Updated on 01/01/2027 02:33:08 UTC
 <!--END_SECTION:waka-->
 
